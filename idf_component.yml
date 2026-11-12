@@ -1,0 +1,4 @@
+version: 1.0.0
+description: Small C utilities I use for my embedded projects
+url: https://github.com/DuLionTech/esp-utils
+license: MIT
