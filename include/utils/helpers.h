@@ -17,11 +17,11 @@
 
 #endif
 
-#define OK ESP_ERROR_CHECK
+#define CHK_ERROR ESP_ERROR_CHECK
 #define RET_FALSE ESP_GOTO_ON_FALSE
 #define RET_ERROR ESP_GOTO_ON_ERROR
 
-#define ON_ERROR(x, goto_tag, log_tag, format, ...) do {                             \
+#define JMP_ERROR(x, goto_tag, log_tag, format, ...) do {                             \
     esp_err_t err_rc_ = (x);                                                         \
     if (unlikely(err_rc_ != ESP_OK)) {                                               \
         ESP_LOGE(log_tag, "%s(%d): " format, __FUNCTION__, __LINE__, ##__VA_ARGS__); \
